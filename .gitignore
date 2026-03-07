@@ -3,9 +3,6 @@
 
 # Application storage & artifacts
 .refinery/
-!.refinery/profiles/
-*.db
-*.sqlite3
 
 # Python overrides
 __pycache__/
@@ -14,7 +11,6 @@ __pycache__/
 *.so
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -32,3 +28,9 @@ htmlcov/
 # OS specific
 .DS_Store
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules

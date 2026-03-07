@@ -89,6 +89,8 @@ def process_corpus_extract_only(
 if __name__ == "__main__":
     import sys
 
+import utils.transport
+import utils.session
     DATA_DIR = Path("data")
     OUTPUT_BASE = Path(".refinery")
 
